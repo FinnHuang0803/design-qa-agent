@@ -1,0 +1,532 @@
+{
+  "source": "sample-spec/design-system.md",
+  "note": "Rules for compare_to_spec. Site-wide rules (§2, §3, §4.2.2) plus the explicit rules of the page sections for the page checked (marked with 'page'). Sentences written as exceptions are left out on purpose: judging them is the agent's job. Sizes are px at 1440px wide; fluidMin is the smallest value of a fluid size. 'line' is the line number in the source file.",
+  "tokens": {
+    "--bg": {
+      "light": "#F5F3EF",
+      "dark": "#161514",
+      "line": 26
+    },
+    "--surface": {
+      "light": "#ECE9E4",
+      "dark": "#1F1E1C",
+      "line": 27
+    },
+    "--line": {
+      "light": "#DEDAD3",
+      "dark": "#2C2A27",
+      "line": 28
+    },
+    "--nav-selected": {
+      "light": "#E4E0D9",
+      "dark": "#2B2926",
+      "line": 29
+    },
+    "--ink": {
+      "light": "#242424",
+      "dark": "#E6E6E6",
+      "line": 30
+    },
+    "--ink-2": {
+      "light": "#575757",
+      "dark": "#B0B0B0",
+      "line": 31
+    },
+    "--ink-3": {
+      "light": "#696969",
+      "dark": "#8C8C8C",
+      "line": 32
+    },
+    "--accent": {
+      "light": "#E14D0A",
+      "dark": "#FF7A3D",
+      "line": 33
+    },
+    "--accent-text": {
+      "light": "#CB3D00",
+      "dark": "#FF7A3D",
+      "line": 34
+    }
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "section": "2",
+      "target": "page",
+      "property": "background-color",
+      "light": "#F5F3EF",
+      "dark": "#161514",
+      "line": 26
+    },
+    {
+      "id": "C2",
+      "section": "2",
+      "target": "all text",
+      "property": "color",
+      "oneOf": {
+        "light": [
+          "#242424",
+          "#575757",
+          "#696969",
+          "#CB3D00"
+        ],
+        "dark": [
+          "#E6E6E6",
+          "#B0B0B0",
+          "#8C8C8C",
+          "#FF7A3D"
+        ]
+      },
+      "note": "Text colours are --ink, --ink-2, --ink-3, or --accent-text for orange text.",
+      "line": 38
+    },
+    {
+      "id": "C3",
+      "section": "2",
+      "target": "all text",
+      "property": "color",
+      "notEqual": {
+        "light": "#E14D0A"
+      },
+      "note": "--accent (light) is 3.6:1, so it is never used for text.",
+      "line": 39
+    },
+    {
+      "id": "C4",
+      "section": "2",
+      "target": "all text",
+      "property": "contrast",
+      "min": 4.5,
+      "note": "All text colours pass 4.5:1 on their background in both modes.",
+      "line": 40
+    },
+    {
+      "id": "T1",
+      "section": "2",
+      "target": "display text: name in nav, page titles, section headings, large statements",
+      "property": "font-family",
+      "value": "Cal Sans",
+      "weight": 400,
+      "line": 51
+    },
+    {
+      "id": "T2",
+      "section": "2",
+      "target": "all other text",
+      "property": "font-family",
+      "value": "Inter",
+      "line": 52
+    },
+    {
+      "id": "T3",
+      "section": "2",
+      "role": "name in nav",
+      "font-family": "Cal Sans",
+      "font-size": 24,
+      "line-height": 24,
+      "font-weight": 400,
+      "color": "primary",
+      "line": 59
+    },
+    {
+      "id": "T4",
+      "section": "2",
+      "role": "nav item",
+      "font-family": "Inter",
+      "font-size": 15,
+      "line-height": 23,
+      "font-weight": 450,
+      "color": "secondary",
+      "line": 60
+    },
+    {
+      "id": "T5",
+      "section": "2",
+      "role": "nav item, selected",
+      "font-family": "Inter",
+      "font-size": 15,
+      "line-height": 23,
+      "font-weight": 500,
+      "color": "primary",
+      "line": 60
+    },
+    {
+      "id": "T6",
+      "section": "2",
+      "role": "hero / page title",
+      "font-family": "Cal Sans",
+      "font-size": 96,
+      "fluidMin": 44,
+      "line-height": "1.04",
+      "font-weight": 400,
+      "color": "primary",
+      "lines": [
+        61,
+        83
+      ]
+    },
+    {
+      "id": "T7",
+      "section": "2",
+      "role": "section heading, major",
+      "font-family": "Cal Sans",
+      "font-size": 42,
+      "fluidMin": 28,
+      "line-height": "1.1",
+      "font-weight": 400,
+      "color": "primary",
+      "lines": [
+        62,
+        83
+      ]
+    },
+    {
+      "id": "T8",
+      "section": "2",
+      "role": "section heading, minor",
+      "font-family": "Cal Sans",
+      "font-size": 32,
+      "fluidMin": 24,
+      "line-height": "1.1",
+      "font-weight": 400,
+      "color": "primary",
+      "lines": [
+        62,
+        83
+      ]
+    },
+    {
+      "id": "T9",
+      "section": "2",
+      "role": "lead paragraph",
+      "font-family": "Inter",
+      "font-size": 18,
+      "line-height": 28.8,
+      "font-weight": 420,
+      "color": "secondary",
+      "line": 63
+    },
+    {
+      "id": "T10",
+      "section": "2",
+      "role": "body",
+      "font-family": "Inter",
+      "font-size": 16,
+      "line-height": 25.6,
+      "font-weight": 420,
+      "color": [
+        "primary",
+        "secondary"
+      ],
+      "note": "Both colours are allowed.",
+      "line": 64
+    },
+    {
+      "id": "T11",
+      "section": "2",
+      "role": "section label, meta",
+      "font-family": "Inter",
+      "font-size": {
+        "min": 13,
+        "max": 15
+      },
+      "line-height": "1.5",
+      "font-weight": {
+        "min": 420,
+        "max": 450
+      },
+      "color": "tertiary",
+      "line": 65
+    },
+    {
+      "id": "T12",
+      "section": "2",
+      "role": "button label",
+      "font-family": "Inter",
+      "font-size": 14,
+      "line-height": 20,
+      "font-weight": 500,
+      "line": 66
+    },
+    {
+      "id": "T13",
+      "section": "2",
+      "role": "emphasis (strong) inside body text",
+      "font-family": "Inter",
+      "font-size": "same as its paragraph",
+      "font-weight": 540,
+      "color": "primary",
+      "line": 68
+    },
+    {
+      "id": "S1",
+      "section": "2",
+      "target": "navigation bar",
+      "property": "height",
+      "value": 64,
+      "line": 77
+    },
+    {
+      "id": "S2",
+      "section": "2",
+      "target": "first section (hero / intro)",
+      "property": "height",
+      "value": "viewport height minus the nav (fills the first screen)",
+      "line": 78
+    },
+    {
+      "id": "S3",
+      "section": "2",
+      "target": "every major section",
+      "property": "space after",
+      "value": 144,
+      "fluidMin": 80,
+      "line": 79
+    },
+    {
+      "id": "S4",
+      "section": "2",
+      "target": "content",
+      "property": "max-width",
+      "value": 1280,
+      "line": 80
+    },
+    {
+      "id": "S5",
+      "section": "2",
+      "target": "content",
+      "property": "side gutter",
+      "value": 40,
+      "fluidMin": 20,
+      "line": 80
+    },
+    {
+      "id": "S6",
+      "section": "2",
+      "target": "grids and lists inside a section",
+      "property": "gap",
+      "value": 32,
+      "fluidMin": 20,
+      "line": 81
+    },
+    {
+      "id": "S7",
+      "section": "2",
+      "target": "footer",
+      "property": "height",
+      "value": 245,
+      "fluidMin": 176,
+      "line": 82
+    },
+    {
+      "id": "N1",
+      "section": "3",
+      "target": "nav items",
+      "property": "order",
+      "value": [
+        "Work",
+        "Lab",
+        "About",
+        "theme toggle"
+      ],
+      "line": 87
+    },
+    {
+      "id": "N2",
+      "section": "3",
+      "target": "selected nav pill",
+      "height": 36,
+      "padding-x": 14,
+      "background-color": "--nav-selected",
+      "line": 88
+    },
+    {
+      "id": "N3",
+      "section": "3",
+      "target": "theme toggle",
+      "width": 40,
+      "height": 40,
+      "icon size": 20,
+      "color": "secondary",
+      "line": 89
+    },
+    {
+      "id": "N4",
+      "section": "3",
+      "target": "nav items below 480px wide",
+      "property": "padding-x",
+      "value": 10,
+      "line": 90
+    },
+    {
+      "id": "F1",
+      "section": "3",
+      "target": "footer credit",
+      "property": "text",
+      "value": "Alex Sample · Made with Claude Code",
+      "line": 92
+    },
+    {
+      "id": "F2",
+      "section": "3",
+      "target": "footer links",
+      "property": "order",
+      "value": [
+        "GitHub",
+        "Blog",
+        "Résumé",
+        "中文履歷"
+      ],
+      "line": 93
+    },
+    {
+      "id": "F3",
+      "section": "3",
+      "target": "footer text and links",
+      "font-family": "Inter",
+      "font-size": 15,
+      "color": "tertiary",
+      "line": 94
+    },
+    {
+      "id": "F4",
+      "section": "2",
+      "target": "footer text and links (Latin)",
+      "property": "font-weight",
+      "value": 420,
+      "line": 71
+    },
+    {
+      "id": "K1",
+      "section": "4.2.2",
+      "target": "outline capsule",
+      "height": 26,
+      "padding-x": 10,
+      "font-family": "Inter",
+      "font-size": 13,
+      "font-weight": 500,
+      "color": "secondary",
+      "background-color": "transparent",
+      "border": "1px --line",
+      "line": 102
+    },
+    {
+      "id": "K2",
+      "section": "4.2.2",
+      "target": "outline capsules",
+      "property": "gap",
+      "value": 8,
+      "line": 103
+    },
+    {
+      "id": "A1",
+      "page": "about",
+      "section": "7.9",
+      "role": "place line",
+      "font-family": "Inter",
+      "font-size": 15,
+      "font-weight": 450,
+      "color": "tertiary",
+      "line": 115
+    },
+    {
+      "id": "A2",
+      "page": "about",
+      "section": "7.9",
+      "role": "button label (colour)",
+      "note": "Résumé ↗ primary: --ink fill, --bg text; the others secondary: --surface fill, --ink text.",
+      "primary": "--bg",
+      "secondary": "--ink",
+      "line": 116
+    },
+    {
+      "id": "A3",
+      "page": "about",
+      "section": "7.9",
+      "role": "How I work title",
+      "font-family": "Inter",
+      "font-size": 18,
+      "font-weight": 500,
+      "line": 117
+    },
+    {
+      "id": "A4",
+      "page": "about",
+      "section": "7.9",
+      "role": "How I work body",
+      "font-family": "Inter",
+      "font-size": 15,
+      "color": "secondary",
+      "line": 117
+    },
+    {
+      "id": "A5",
+      "page": "about",
+      "section": "7.2a",
+      "role": "skill group label",
+      "font-family": "Inter",
+      "font-size": 15,
+      "font-weight": 450,
+      "color": "tertiary",
+      "line": 111
+    },
+    {
+      "id": "A6",
+      "page": "about",
+      "section": "7.9",
+      "role": "entry first line",
+      "font-family": "Inter",
+      "font-size": 18,
+      "font-weight": 500,
+      "color": "primary",
+      "line": 118
+    },
+    {
+      "id": "A7",
+      "page": "about",
+      "section": "7.9",
+      "role": "entry second line",
+      "font-family": "Inter",
+      "font-size": 15,
+      "color": "secondary",
+      "line": 118
+    },
+    {
+      "id": "A8",
+      "page": "about",
+      "section": "7.9",
+      "role": "entry years",
+      "font-family": "Inter",
+      "font-size": 15,
+      "color": "tertiary",
+      "line": 118
+    },
+    {
+      "id": "A9",
+      "page": "about",
+      "section": "7.9",
+      "role": "closing line",
+      "font-family": "Cal Sans",
+      "font-size": 96,
+      "fluidMin": 44,
+      "font-weight": 400,
+      "color": "primary",
+      "line": 119
+    },
+    {
+      "id": "A10",
+      "page": "about",
+      "section": "7.10",
+      "role": "analytics note",
+      "font-family": "Inter",
+      "font-size": 13,
+      "color": "tertiary",
+      "line": 123
+    }
+  ],
+  "colourRoles": {
+    "primary": "--ink",
+    "secondary": "--ink-2",
+    "tertiary": "--ink-3"
+  }
+}

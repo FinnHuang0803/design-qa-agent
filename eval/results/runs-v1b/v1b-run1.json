@@ -1,0 +1,92 @@
+{
+  "name": "v1b-run1",
+  "url": "http://localhost:4311/about-test.html",
+  "prompt": "prompts\\agent-v1b.md",
+  "started": "2026-12-08T04:32:09.612Z",
+  "finished": "2026-12-08T04:33:27.500Z",
+  "model": "gemini-3.5-flash-lite",
+  "thinkingLevel": "default",
+  "limits": {
+    "maxToolCalls": 20,
+    "maxTokens": 200000,
+    "maxConsecutiveToolFailures": 2
+  },
+  "issues": [
+    {
+      "element": "#recognition",
+      "section": "7.3",
+      "theme": "light",
+      "measured": {
+        "font-weight": "700"
+      },
+      "expected": "weight 400 (Cal Sans)",
+      "description": "Recognition heading font weight is 700 instead of 400.",
+      "guard": {
+        "support": "supported",
+        "checked": 1,
+        "missing": []
+      }
+    },
+    {
+      "element": "strong",
+      "section": "2",
+      "theme": "light",
+      "measured": {
+        "font-weight": "700"
+      },
+      "expected": "weight 540",
+      "description": "Emphasis weight inside body text is 700 instead of 540.",
+      "guard": {
+        "support": "supported",
+        "checked": 1,
+        "missing": []
+      }
+    }
+  ],
+  "needs_human": [],
+  "summary": "Checked http://localhost:4311/about-test.html against the design system. Found two typographic weight issues: the Recognition heading font weight is 700 instead of 400, and the emphasis weight inside body text is 700 instead of 540.",
+  "unfinished": false,
+  "stopReason": "save_report",
+  "findingsFrom": "save_report",
+  "reportSaved": {
+    "saved": false,
+    "reason": "the person did not approve writing the report"
+  },
+  "toolCalls": 6,
+  "modelCalls": 3,
+  "tokens": {
+    "prompt": 22111,
+    "output": 337,
+    "thoughts": 0,
+    "total": 22448
+  },
+  "retries": [],
+  "toolSequence": [
+    "read_design_spec",
+    "read_design_spec",
+    "read_design_spec",
+    "read_design_spec",
+    "screenshot_page",
+    "save_report"
+  ],
+  "coverage": {
+    "contrastCalls": 0,
+    "screenshots": [
+      "desktop/light"
+    ],
+    "themesSeen": [
+      "light"
+    ],
+    "viewportsSeen": [
+      "desktop"
+    ],
+    "specSectionsRead": [
+      "(contents)",
+      "2",
+      "3",
+      "7"
+    ],
+    "summaryMentionsUnread": [],
+    "issuesCitingUnread": []
+  }
+}

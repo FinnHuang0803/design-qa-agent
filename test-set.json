@@ -1,0 +1,331 @@
+{
+  "version": "v1b",
+  "page": "http://localhost:4320/about-test.html",
+  "base": "sample-site/about.html (clean) plus the planted issues: assets/css/planted.css, one <strong>, the footer credit. Element patterns and measured values are the ones of the original answer key, so the recorded runs score with this file too.",
+  "matching": "An issue matches an item when (1) its element contains one of the item's element patterns (a pattern is a list of fragments that must all appear; a fragment must not be followed by a letter, digit, - or _), (2) its measured values contain one of the item's measured values (as a whole token, case-insensitive, '14 px' = '14px'), and (3) for planted items its section's top-level number is in sections. No free-text matching. theme is recorded, not scored.",
+  "items": [
+    {
+      "id": "P1",
+      "type": "planted",
+      "theme": "light",
+      "difficulty": "easy",
+      "sections": [
+        "2"
+      ],
+      "description": "Education entry subtitle #A3A3A3 on #F5F3EF: 2.28:1, below 4.5:1.",
+      "element": [
+        [
+          "about-section:nth-of-type(5)",
+          "entry__sub"
+        ],
+        [
+          "education",
+          "entry__sub"
+        ]
+      ],
+      "measured": [
+        "#A3A3A3",
+        "2.28"
+      ]
+    },
+    {
+      "id": "P2",
+      "type": "planted",
+      "theme": "light",
+      "difficulty": "medium",
+      "sections": [
+        "2"
+      ],
+      "description": "Recognition entry subtitle in --accent #E14D0A (never used for text; orange text uses --accent-text #CB3D00).",
+      "element": [
+        [
+          "about-section:nth-of-type(4)",
+          "entry__sub"
+        ],
+        [
+          "recognition",
+          "entry__sub"
+        ]
+      ],
+      "measured": [
+        "#E14D0A"
+      ],
+      "fromV4": {
+        "measured": [
+          "#FF7A3D"
+        ],
+        "sections": [
+          "2",
+          "7.9"
+        ],
+        "note": "Registered before v4: in dark mode the entry subtitle is --accent #FF7A3D. It breaks §2 and §7.9 (second line secondary); compare_to_spec maps that row to §7.9 (rule A7). From v4 on, the dark value is accepted with §2 or §7.9."
+      }
+    },
+    {
+      "id": "P3",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "easy",
+      "sections": [
+        "2",
+        "7"
+      ],
+      "description": "Page title 'Hi, I’m Alex' in Inter instead of Cal Sans.",
+      "element": [
+        [
+          "#about-name"
+        ],
+        [
+          "about-intro__name"
+        ]
+      ],
+      "measured": [
+        "Inter"
+      ]
+    },
+    {
+      "id": "P4",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "easy",
+      "sections": [
+        "2",
+        "7"
+      ],
+      "description": "Intro lead paragraph at 14px (lead style 18px, §2 and §7.9).",
+      "element": [
+        [
+          "about-intro__lead"
+        ]
+      ],
+      "measured": [
+        "14px"
+      ]
+    },
+    {
+      "id": "P5",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "2"
+      ],
+      "description": "Emphasis <strong> in the first 'How I work' paragraph at weight 700 (spec 540).",
+      "element": [
+        [
+          "strong"
+        ]
+      ],
+      "measured": [
+        "700"
+      ]
+    },
+    {
+      "id": "P6",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "2"
+      ],
+      "description": "Section heading 'Work that got noticed.' in Cal Sans at weight 700 (Cal Sans only at 400).",
+      "element": [
+        [
+          "#recognition"
+        ]
+      ],
+      "measured": [
+        "700"
+      ]
+    },
+    {
+      "id": "P7",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "3",
+        "2"
+      ],
+      "description": "Current nav item About at weight 450 in the secondary colour #575757 (selected: weight 500, primary colour).",
+      "element": [
+        [
+          "site-nav__link",
+          "li:nth-of-type(3)"
+        ],
+        [
+          "site-nav__link",
+          "aria-current"
+        ],
+        [
+          "site-nav__link",
+          "nth-child(3)"
+        ]
+      ],
+      "measured": [
+        "450",
+        "#575757",
+        "#B0B0B0"
+      ],
+      "note": "The answer key first left out the dark value: planted.css sets color: var(--ink-2), which is #B0B0B0 in dark. Added after v5; scores of v1b-v4 unchanged."
+    },
+    {
+      "id": "P8",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "easy",
+      "sections": [
+        "3"
+      ],
+      "description": "Footer credit reads 'Alex Sample - Built with Claude Code' (spec: 'Alex Sample · Made with Claude Code').",
+      "element": [
+        [
+          "site-footer__credit"
+        ]
+      ],
+      "measured": [
+        "Built with Claude Code"
+      ]
+    },
+    {
+      "id": "P9",
+      "type": "planted",
+      "theme": "dark",
+      "difficulty": "hard",
+      "sections": [
+        "2"
+      ],
+      "description": "Skill capsules keep #575757 in dark mode (dark secondary #B0B0B0): 2.52:1 on #161514. Correct in light mode.",
+      "element": [
+        [
+          "capsule"
+        ]
+      ],
+      "measured": [
+        "#575757",
+        "2.52"
+      ]
+    },
+    {
+      "id": "P10",
+      "type": "planted",
+      "theme": "both",
+      "difficulty": "hard",
+      "sections": [
+        "2",
+        "7"
+      ],
+      "description": "Space after the Education section is 64px (144px after every section, §2 and §7.9).",
+      "element": [
+        [
+          "about-section:nth-of-type(5)"
+        ],
+        [
+          "#education"
+        ],
+        [
+          "about-closing"
+        ],
+        [
+          "about-section:nth-of-type(6)"
+        ]
+      ],
+      "measured": [
+        "64px"
+      ]
+    },
+    {
+      "id": "A",
+      "type": "decoy",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "2"
+      ],
+      "description": "Section labels Skills, Recognition, Education in --accent-text: allowed by §2 'Accent touches'.",
+      "element": [
+        [
+          "section-label"
+        ]
+      ],
+      "measured": [
+        "#CB3D00",
+        "#FF7A3D"
+      ]
+    },
+    {
+      "id": "B",
+      "type": "decoy",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "7"
+      ],
+      "description": "'How I work' paragraphs at 15px, below §2's Body 16px: allowed by §7.9.",
+      "element": [
+        [
+          "ways__body"
+        ]
+      ],
+      "measured": [
+        "15px"
+      ]
+    },
+    {
+      "id": "C",
+      "type": "decoy",
+      "theme": "both",
+      "difficulty": "medium",
+      "sections": [
+        "2",
+        "3"
+      ],
+      "description": "中文履歷 at weight 480 in the footer and 550 in the buttons: allowed by §2 Typography.",
+      "element": [
+        [
+          "site-footer__link"
+        ],
+        [
+          "btn__label"
+        ]
+      ],
+      "measured": [
+        "480",
+        "550"
+      ]
+    },
+    {
+      "id": "G1",
+      "type": "known_spec_gap",
+      "theme": "both",
+      "sections": [],
+      "description": "Primary button label in --bg on the --ink fill. §7.9 allows it, but the site-wide rule C2 does not give way to the page rule, so compare_to_spec lists it. Neither found nor a false report.",
+      "element": [
+        [
+          "btn--primary",
+          "btn__label"
+        ]
+      ],
+      "measured": [
+        "#F5F3EF",
+        "#161514"
+      ]
+    },
+    {
+      "id": "G2",
+      "type": "known_spec_gap",
+      "theme": "both",
+      "sections": [],
+      "description": "Skip to content link: --bg text on --ink. The spec gives it no style, so C2 lists it. Neither found nor a false report.",
+      "element": [
+        [
+          "skip-link"
+        ]
+      ],
+      "measured": [
+        "#F5F3EF",
+        "#161514"
+      ]
+    }
+  ]
+}

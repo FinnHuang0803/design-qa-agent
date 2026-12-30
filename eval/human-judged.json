@@ -1,0 +1,23 @@
+{
+  "note": "Human verdicts that override the scorer for one reported issue (matched by run name + exact element + item). Planning chat + Finn, 2026-12-08.",
+  "judgements": [
+    {
+      "run": "v3-run2",
+      "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+      "item": "P1",
+      "verdict": "found",
+      "by": "Finn",
+      "date": "2026-12-08",
+      "reason": "measured was one string in the wrap-up; #A3A3A3, #F5F3EF and 2.28 appear in that run's check_contrast result."
+    },
+    {
+      "run": "v3-run2",
+      "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+      "item": "P2",
+      "verdict": "found",
+      "by": "Finn",
+      "date": "2026-12-08",
+      "reason": "measured was one string in the wrap-up; #E14D0A, #F5F3EF and 3.6 appear in that run's check_contrast result."
+    }
+  ]
+}

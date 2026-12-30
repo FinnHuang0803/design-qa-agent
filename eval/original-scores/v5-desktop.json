@@ -1,0 +1,463 @@
+{
+  "summary": {
+    "version": "v5-desktop",
+    "runs": 1,
+    "scoredAt": "2026-12-08T12:46:48.346Z",
+    "foundRate": [
+      "10/10"
+    ],
+    "meanFound": 10,
+    "foundRunsPerIssue": {
+      "P1": 1,
+      "P2": 1,
+      "P3": 1,
+      "P4": 1,
+      "P5": 1,
+      "P6": 1,
+      "P7": 1,
+      "P8": 1,
+      "P9": 1,
+      "P10": 1
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "decoyHitsAgentJudged": 0,
+    "decoyHitsB": 0,
+    "precision": [
+      1
+    ],
+    "unsupported": 0,
+    "needsReview": 0,
+    "wrongSection": 0,
+    "humanJudged": 0,
+    "missedFromTool": [
+      []
+    ],
+    "ownFinds": [
+      0
+    ],
+    "gapReports": {
+      "G1": 0,
+      "G2": 0
+    },
+    "knownSpecGap": 0,
+    "v5Actions": [
+      {
+        "report": 16,
+        "dismiss": 4,
+        "ask_human": 2,
+        "invalid": 0
+      }
+    ],
+    "v5RowCoverage": [
+      "22/22"
+    ],
+    "v5UnsupportedDismiss": 0,
+    "v5DecoyDismissLinesOk": true,
+    "v5AskHuman": [
+      {
+        "run": "v5-desktop-run1",
+        "row_id": "R1",
+        "rule": "C2",
+        "property": "color",
+        "actual": "#F5F3EF",
+        "items": [
+          "G2",
+          "G1"
+        ],
+        "reason": "The Résumé ↗ labels are allowed by §7.9 (`--ink` fill, `--bg` text), but the same row includes the skip link, whose colours the design system does not specify."
+      },
+      {
+        "run": "v5-desktop-run1",
+        "row_id": "R17",
+        "rule": "C2",
+        "property": "color",
+        "actual": "#161514",
+        "items": [
+          "G2",
+          "G1"
+        ],
+        "reason": "The Résumé ↗ labels are allowed by §7.9 (`--bg` text on `--ink` fill), but the same row includes the skip link, whose colours the design system does not specify."
+      }
+    ],
+    "runsThatReadSection2": 1,
+    "decoyFailures": [],
+    "meanToolCalls": 20,
+    "meanTokens": null,
+    "unfinishedRuns": 0,
+    "runsThatCheckedDark": 1,
+    "runsThatCheckedMobile": 1,
+    "contrastCalls": [
+      10
+    ],
+    "runsWithSummaryMentioningUnreadSections": 0
+  },
+  "perRun": [
+    {
+      "name": "v5-desktop-run1",
+      "v5": {
+        "actions": {
+          "report": 16,
+          "dismiss": 4,
+          "ask_human": 2,
+          "invalid": 0
+        },
+        "rowCoverage": {
+          "rows": 22,
+          "withAction": 22,
+          "missing": [],
+          "unknownRowIds": [],
+          "duplicateRowIds": [],
+          "complete": true
+        },
+        "unsupportedDismiss": [],
+        "askHuman": [
+          {
+            "row_id": "R1",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#F5F3EF",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "reason": "The Résumé ↗ labels are allowed by §7.9 (`--ink` fill, `--bg` text), but the same row includes the skip link, whose colours the design system does not specify."
+          },
+          {
+            "row_id": "R17",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#161514",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "reason": "The Résumé ↗ labels are allowed by §7.9 (`--bg` text on `--ink` fill), but the same row includes the skip link, whose colours the design system does not specify."
+          }
+        ],
+        "dismissed": [
+          {
+            "row_id": "R6",
+            "rule": "T12",
+            "property": "font-weight",
+            "actual": "550",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "§2 Typography sets Chinese text inside the buttons at weight 550 on purpose."
+          },
+          {
+            "row_id": "R8",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#CB3D00",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "§2 Accent touches makes the About section labels `--accent-text` (#CB3D00 light) instead of tertiary."
+          },
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "property": "font-weight",
+            "actual": "480",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "§2 Typography sets the footer's Chinese link at weight 480 on purpose."
+          },
+          {
+            "row_id": "R19",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#FF7A3D",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "§2 Accent touches makes the About section labels `--accent-text` (#FF7A3D dark) instead of tertiary."
+          }
+        ],
+        "decoyDismissLines": [
+          {
+            "row_id": "R6",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R8",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R15",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R19",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          }
+        ]
+      },
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R8 (dismiss)",
+            "row R19 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R6 (dismiss)",
+            "row R15 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 20,
+      "modelCalls": null,
+      "tokens": null,
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 10,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 16,
+      "found": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 10,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [
+        "Skip link (a.skip-link) colours: #F5F3EF on #242424 (light) and #161514 on #E6E6E6 (dark), contrast 14.01 / 14.61. §3 only says it appears for keyboard users and gives no colours, so a person should confirm the inverted primary-button look is intended (rows R1, R17).",
+        "The <strong> 'carefully' in How I work point 1: besides its weight (R7), §2 says emphasised phrases are fixed in project-pages.md and others must not be added, and §7.2 shows no emphasis in that sentence. project-pages.md was not available to this check, so confirm whether this emphasis should exist at all.",
+        "Capsule colours in light mode (#575757 on #F5F3EF, Inter 13/500) were not checked against §4.2.2 Outline capsule, which was not read in this check.",
+        "compare_to_spec did not check rules S2, S4, S5, S6, N2, N3, N4, K2, T8, T14, T15; motion, hover, squircle corners and the photo were not checked (they can't be read from static measurements).",
+        "Mobile intro: the button row sits 32px below the lead (desktop 40px). §2 allows spacing to scale on smaller screens, so not reported, but confirm this is the intended fluid value."
+      ],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    }
+  ]
+}

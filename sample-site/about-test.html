@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Alex Sample</title>
+<link rel="icon" href="data:,">
+<script src="/assets/js/theme.js"></script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<!-- Test page: about.html plus the planted issues (planted.css, the added <strong>, the footer credit). See test-set.json. -->
+<link rel="stylesheet" href="/assets/css/planted.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a class="site-nav__name" href="/about.html">Alex Sample</a>
+      <nav aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#main">Work</a></li>
+          <li><a class="site-nav__link" href="#main">Lab</a></li>
+          <li><a class="site-nav__link" href="#main" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container about-intro" aria-labelledby="about-name">
+      <div class="about-intro__text">
+        <p class="about-intro__place">Based in Sampletown</p>
+        <h1 class="about-intro__name" id="about-name">Hi, I’m Alex</h1>
+        <p class="about-intro__lead">I’m a made-up designer on a made-up page.</p>
+        <div class="about-actions">
+          <a class="btn btn--primary" href="#main"><span class="btn__label">Résumé ↗</span></a>
+          <a class="btn btn--secondary" href="#main"><span class="btn__label"><span lang="zh-Hant">中文履歷</span> ↗</span></a>
+          <a class="btn btn--secondary" href="mailto:hello@example.com"><span class="btn__label">Email</span></a>
+        </div>
+      </div>
+      <div class="about-photo"></div>
+    </section>
+
+    <section class="container about-section" aria-labelledby="how-i-work">
+      <h2 class="about-heading" id="how-i-work">How I work</h2>
+      <ul class="ways">
+        <li class="ways__item"><h3 class="ways__title">Ask first.</h3><p class="ways__body">I start with <strong>one clear question</strong> and write down the answer.</p></li>
+        <li class="ways__item"><h3 class="ways__title">Try it early.</h3><p class="ways__body">A rough version on the first day shows more than a long plan.</p></li>
+        <li class="ways__item"><h3 class="ways__title">Check twice.</h3><p class="ways__body">I measure the result and compare it with what we agreed.</p></li>
+      </ul>
+    </section>
+
+    <section class="container about-section about-list" aria-labelledby="skills">
+      <div class="about-list__head">
+        <p class="section-label">Skills</p>
+        <h2 class="about-heading" id="skills">Tools I reach for.</h2>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-group"><h3 class="skill-group__label">Design</h3><ul class="capsules"><li class="capsule">Interface</li><li class="capsule">Prototype</li><li class="capsule">Type</li><li class="capsule">Icons</li><li class="capsule">Layout</li></ul></div>
+        <div class="skill-group"><h3 class="skill-group__label">Code</h3><ul class="capsules"><li class="capsule">HTML</li><li class="capsule">CSS</li><li class="capsule">JavaScript</li></ul></div>
+      </div>
+    </section>
+
+    <section class="container about-section about-list" aria-labelledby="recognition">
+      <div class="about-list__head">
+        <p class="section-label">Recognition</p>
+        <h2 class="about-heading" id="recognition">Work that got noticed.</h2>
+      </div>
+      <ul class="entries">
+        <li class="entry">
+          <div class="entry__main">
+            <p class="entry__title">Example Design Award</p>
+            <p class="entry__sub">A Very Good Teapot</p>
+          </div>
+          <p class="entry__year">2025</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container about-section about-list" aria-labelledby="education">
+      <div class="about-list__head">
+        <p class="section-label">Education</p>
+        <h2 class="about-heading" id="education">Where I learned the craft.</h2>
+      </div>
+      <ul class="entries">
+        <li class="entry">
+          <div class="entry__main">
+            <p class="entry__title">Bachelor of Examples</p>
+            <p class="entry__sub">Example University</p>
+          </div>
+          <p class="entry__year">2020–2024</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container about-section about-closing" aria-label="Closing">
+      <p class="about-closing__line">Thanks for reading this far.</p>
+        <div class="about-actions about-actions--center">
+          <a class="btn btn--primary" href="#main"><span class="btn__label">Résumé ↗</span></a>
+          <a class="btn btn--secondary" href="#main"><span class="btn__label"><span lang="zh-Hant">中文履歷</span> ↗</span></a>
+          <a class="btn btn--secondary" href="mailto:hello@example.com"><span class="btn__label">Email</span></a>
+        </div>
+      <p class="about-closing__note">This page is a sample. The person, the award and the school do not exist.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__credit">Alex Sample - Built with Claude Code</p>
+      <ul class="site-footer__links">
+        <li><a class="site-footer__link" href="#main">GitHub</a></li>
+        <li><a class="site-footer__link" href="#main">Blog</a></li>
+        <li><a class="site-footer__link" href="#main">Résumé</a></li>
+        <li><a class="site-footer__link" href="#main" lang="zh-Hant">中文履歷</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

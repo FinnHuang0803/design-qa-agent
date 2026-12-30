@@ -1,0 +1,286 @@
+{
+  "summary": {
+    "version": "v3",
+    "runs": 3,
+    "scoredAt": "2026-12-08T05:41:52.218Z",
+    "foundRate": [
+      "3/10",
+      "2/10",
+      "3/10"
+    ],
+    "meanFound": 2.7,
+    "foundRunsPerIssue": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 0,
+      "P5": 0,
+      "P6": 2,
+      "P7": 0,
+      "P8": 1,
+      "P9": 0,
+      "P10": 0
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "precision": [
+      1,
+      1,
+      1
+    ],
+    "unsupported": 0,
+    "needsReview": 0,
+    "wrongSection": 0,
+    "humanJudged": 2,
+    "knownSpecGap": 0,
+    "meanToolCalls": 19,
+    "meanTokens": 167750,
+    "unfinishedRuns": 1,
+    "runsThatCheckedDark": 3,
+    "runsThatCheckedMobile": 3,
+    "contrastCalls": [
+      11,
+      12,
+      8
+    ],
+    "runsWithSummaryMentioningUnreadSections": 2
+  },
+  "perRun": [
+    {
+      "name": "v3-run1",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 20,
+      "modelCalls": 12,
+      "tokens": {
+        "prompt": 287192,
+        "output": 1280,
+        "thoughts": 2507,
+        "total": 290979
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 11,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [
+          "1"
+        ],
+        "issuesCitingUnread": []
+      },
+      "reported": 3,
+      "found": [
+        "P1",
+        "P2",
+        "P6"
+      ],
+      "foundCount": 3,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        }
+      ]
+    },
+    {
+      "name": "v3-run2",
+      "stopReason": "tool_call_limit",
+      "unfinished": true,
+      "findingsFrom": "wrap_up_after_limit",
+      "toolCalls": 20,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 103255,
+        "output": 1201,
+        "thoughts": 1581,
+        "total": 106037
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 12,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 2,
+      "found": [
+        "P1",
+        "P2"
+      ],
+      "foundCount": 2,
+      "precision": 1,
+      "humanJudged": [
+        "P1",
+        "P2"
+      ],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    },
+    {
+      "name": "v3-run3",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 17,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 102053,
+        "output": 931,
+        "thoughts": 3251,
+        "total": 106235
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 8,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [
+          "1"
+        ],
+        "issuesCitingUnread": []
+      },
+      "reported": 3,
+      "found": [
+        "P3",
+        "P6",
+        "P8"
+      ],
+      "foundCount": 3,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "#about-name",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        }
+      ]
+    }
+  ]
+}

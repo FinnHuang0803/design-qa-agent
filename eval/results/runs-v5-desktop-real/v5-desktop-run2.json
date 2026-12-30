@@ -1,0 +1,248 @@
+{
+  "name": "v5-desktop-run2",
+  "url": "http://localhost:4310/about/",
+  "prompt": "mcp prompt design_qa (prompts/agent-v5.md)",
+  "started": "2026-12-08T12:36:53.050Z",
+  "finished": "2026-12-08T12:44:08.668Z",
+  "model": "claude-desktop",
+  "client": {
+    "name": "local-agent-mode-design-qa",
+    "version": "1.0.0"
+  },
+  "promptUsed": null,
+  "thinkingLevel": null,
+  "limits": {
+    "timeoutMs": 120000,
+    "maxOutputChars": 100000
+  },
+  "tpm": null,
+  "reportFormat": "v5",
+  "rowActions": [
+    {
+      "row_id": "R1",
+      "action": "dismiss",
+      "rule": "C2",
+      "section": "2",
+      "property": "color",
+      "actual": "#F5F3EF",
+      "expected": "#242424 / #575757 / #696969 / #CB3D00",
+      "selectors": [
+        "a.skip-link",
+        "div.about-intro__text:nth-of-type(1) > div.about-actions > a.btn.btn--primary:nth-of-type(1) > span.btn__label:nth-of-type(2)",
+        "div.about-actions.about-actions--center > a.btn.btn--primary:nth-of-type(1) > span.btn__label:nth-of-type(2)"
+      ],
+      "modes": [
+        "desktop/light",
+        "mobile/light"
+      ],
+      "reason": "The primary button is specified with --bg text (#F5F3EF) on an --ink fill; the skip link uses the same primary-button style, which the spec does not colour explicitly (flagged under needs_human).",
+      "status": "ok",
+      "spec_quote": "Résumé ↗ is primary (`--ink` fill, `--bg` text; hover slightly lighter); Copy email and 中文履歷 ↗ are secondary (`--surface` fill, `--ink` text; hover `--nav-selected`); 中文履歷 ↗ is an exact copy of the secondary button as a link, without the Copy email feedback.",
+      "spec_lines": [
+        597
+      ],
+      "multiple_match": false
+    },
+    {
+      "row_id": "R2",
+      "action": "dismiss",
+      "rule": "T12",
+      "section": "2",
+      "property": "font-weight",
+      "actual": "550",
+      "expected": "500",
+      "selectors": [
+        "div.about-intro__text:nth-of-type(1) > div.about-actions > a.btn.btn--secondary:nth-of-type(2) > span.btn__label:nth-of-type(2) > span",
+        "div.about-actions.about-actions--center > a.btn.btn--secondary:nth-of-type(2) > span.btn__label:nth-of-type(2) > span"
+      ],
+      "modes": [
+        "desktop/light",
+        "desktop/dark",
+        "mobile/light",
+        "mobile/dark"
+      ],
+      "reason": "Chinese text inside the buttons is deliberately set at 550.",
+      "status": "ok",
+      "spec_quote": "At the same nominal weight its strokes look thinner than Inter's, so Chinese text is set heavier to match the Latin label beside it (checked zoomed): **550** inside the buttons (next to Inter 500) and **480** in the footer (next to Inter 420).",
+      "spec_lines": [
+        70
+      ],
+      "multiple_match": false
+    },
+    {
+      "row_id": "R3",
+      "action": "dismiss",
+      "rule": "T11",
+      "section": "2",
+      "property": "color",
+      "actual": "#CB3D00",
+      "expected": "tertiary #696969",
+      "selectors": [
+        "section.container.about-section:nth-of-type(3) > div.about-list__head:nth-of-type(1) > p.section-label",
+        "section.container.about-section:nth-of-type(4) > div.about-list__head > p.section-label",
+        "section.container.about-section:nth-of-type(5) > div.about-list__head > p.section-label"
+      ],
+      "modes": [
+        "desktop/light",
+        "mobile/light"
+      ],
+      "reason": "The About section labels are specified in --accent-text (#CB3D00 light), not tertiary.",
+      "status": "ok",
+      "spec_quote": "About section labels (Skills, Recognition, Education; How I work has no label) and the info-line labels on project pages (Role, Year, Type) use `--accent-text`.",
+      "spec_lines": [
+        46
+      ],
+      "multiple_match": false
+    },
+    {
+      "row_id": "R4",
+      "action": "dismiss",
+      "rule": "F4",
+      "section": "2",
+      "property": "font-weight",
+      "actual": "480",
+      "expected": "420",
+      "selectors": [
+        "li:nth-of-type(4) > a.site-footer__link"
+      ],
+      "modes": [
+        "desktop/light",
+        "desktop/dark",
+        "mobile/light",
+        "mobile/dark"
+      ],
+      "reason": "The footer's 中文履歷 link is deliberately set at 480.",
+      "status": "ok",
+      "spec_quote": "At the same nominal weight its strokes look thinner than Inter's, so Chinese text is set heavier to match the Latin label beside it (checked zoomed): **550** inside the buttons (next to Inter 500) and **480** in the footer (next to Inter 420).",
+      "spec_lines": [
+        70
+      ],
+      "multiple_match": false
+    },
+    {
+      "row_id": "R5",
+      "action": "dismiss",
+      "rule": "C2",
+      "section": "2",
+      "property": "color",
+      "actual": "#161514",
+      "expected": "#E6E6E6 / #B0B0B0 / #8C8C8C / #FF7A3D",
+      "selectors": [
+        "a.skip-link",
+        "div.about-intro__text:nth-of-type(1) > div.about-actions > a.btn.btn--primary:nth-of-type(1) > span.btn__label:nth-of-type(2)",
+        "div.about-actions.about-actions--center > a.btn.btn--primary:nth-of-type(1) > span.btn__label:nth-of-type(2)"
+      ],
+      "modes": [
+        "desktop/dark",
+        "mobile/dark"
+      ],
+      "reason": "Dark-mode equivalent of R1: --bg text (#161514) on an --ink fill (#E6E6E6) is the specified primary button.",
+      "status": "ok",
+      "spec_quote": "Résumé ↗ is primary (`--ink` fill, `--bg` text; hover slightly lighter); Copy email and 中文履歷 ↗ are secondary (`--surface` fill, `--ink` text; hover `--nav-selected`); 中文履歷 ↗ is an exact copy of the secondary button as a link, without the Copy email feedback.",
+      "spec_lines": [
+        597
+      ],
+      "multiple_match": false
+    },
+    {
+      "row_id": "R6",
+      "action": "dismiss",
+      "rule": "T11",
+      "section": "2",
+      "property": "color",
+      "actual": "#FF7A3D",
+      "expected": "tertiary #8C8C8C",
+      "selectors": [
+        "section.container.about-section:nth-of-type(3) > div.about-list__head:nth-of-type(1) > p.section-label",
+        "section.container.about-section:nth-of-type(4) > div.about-list__head > p.section-label",
+        "section.container.about-section:nth-of-type(5) > div.about-list__head > p.section-label"
+      ],
+      "modes": [
+        "desktop/dark",
+        "mobile/dark"
+      ],
+      "reason": "Dark-mode --accent-text is #FF7A3D, which is what the labels use.",
+      "status": "ok",
+      "spec_quote": "About section labels (Skills, Recognition, Education; How I work has no label) and the info-line labels on project pages (Role, Year, Type) use `--accent-text`.",
+      "spec_lines": [
+        46
+      ],
+      "multiple_match": false
+    }
+  ],
+  "rowCoverage": {
+    "rows": 6,
+    "withAction": 6,
+    "missing": [],
+    "unknownRowIds": [],
+    "duplicateRowIds": [],
+    "complete": true
+  },
+  "issues": [],
+  "needs_human": [
+    "Skip link (a.skip-link) uses #F5F3EF on #242424 (light) and #161514 on #E6E6E6 (dark), like the primary button; §3 only says it appears for keyboard users and does not set its colours — confirm this styling is intended.",
+    "Mobile (375px) intro: the button row starts 32px below the lead paragraph (lead bottom 267, Résumé pill top 299) while §7.9 says 'buttons 40px below'; desktop measures 40px. §7.9 gives no fluid range for this gap — confirm whether shrinking to 32px on mobile is acceptable.",
+    "Mobile (375px) How I work: the first point title sits 40px under the heading (gapAbove 40) while §7.9 says the points are '48px under the heading'; desktop measures 48px. No fluid range is given for this gap — confirm.",
+    "Skill capsules (Inter 13px / 500, #575757 light, #B0B0B0 dark) were not checked against §4.2.2 Outline capsule, which was not read within the tool budget.",
+    "Not measurable with these tools: letter-spacing values, intro photo width (480px rule), squircle corners on the photo, and the 24px entry padding / --line rules in Recognition and Education.",
+    "§7.3 writes the Recognition entry as \"[award project]\" in quotes; the page shows it without quotation marks — confirm whether the quotes in the spec are only notation."
+  ],
+  "summary": "Design spec read: contents, §2, §3, §7. Screenshots: desktop/light, desktop/dark, mobile/light, mobile/dark. Tool calls: read_design_spec 4, screenshot_page 4, compare_to_spec 1, check_contrast 9, save_report 1.",
+  "unfinished": false,
+  "stopReason": "save_report",
+  "findingsFrom": "save_report",
+  "reportSaved": {
+    "saved": true,
+    "path": "reports\\report-2026-12-08T12-44-08-662Z.json"
+  },
+  "toolCalls": 19,
+  "modelCalls": null,
+  "tokens": null,
+  "retries": null,
+  "toolSequence": [
+    "read_design_spec",
+    "read_design_spec",
+    "read_design_spec",
+    "read_design_spec",
+    "screenshot_page",
+    "screenshot_page",
+    "screenshot_page",
+    "screenshot_page",
+    "compare_to_spec",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "check_contrast",
+    "save_report"
+  ],
+  "coverage": {
+    "contrastCalls": 9,
+    "screenshots": [
+      "desktop/light",
+      "desktop/dark",
+      "mobile/light",
+      "mobile/dark"
+    ],
+    "themesSeen": [
+      "light",
+      "dark"
+    ],
+    "viewportsSeen": [
+      "desktop",
+      "mobile"
+    ],
+    "specSectionsRead": [
+      "(contents)",
+      "2",
+      "3",
+      "7"
+    ],
+    "summaryMentionsUnread": [],
+    "issuesCitingUnread": []
+  }
+}

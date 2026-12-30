@@ -1,0 +1,22 @@
+/* The planted issues of about-test.html (see ../../../test-set.json). Loaded after site.css.
+   Nothing here touches the decoys: those are part of the clean page. */
+
+/* P1: text contrast below 4.5:1 (Education entry, second line) */
+.about-list:has(#education) .entry__sub { color: #A3A3A3; }
+/* P2: text in --accent, which is never used for text (Recognition entry, second line) */
+.about-list:has(#recognition) .entry__sub { color: var(--accent); }
+/* P3: page title in Inter instead of Cal Sans */
+#about-name { font-family: var(--font-text); }
+/* P4: lead paragraph at 14px (spec 18px) */
+.about-intro__lead { font-size: 14px; line-height: 22px; }
+/* P5: emphasis at weight 700 (spec 540) */
+.ways__body strong { font-weight: 700; }
+/* P6: section heading in Cal Sans with bold */
+#recognition { font-weight: 700; }
+/* P7: current navigation item without weight 500 and the primary colour */
+.site-nav__link[aria-current="page"] { font-weight: 450; color: var(--ink-2); }
+/* P8 is in the HTML: the footer credit text. */
+/* P9: skill capsules keep the light secondary colour in dark mode */
+:root[data-theme="dark"] .capsule { color: #575757; }
+/* P10: space after the Education section 64px (spec 144px) */
+.about-list:has(#education) { padding-bottom: 64px; }

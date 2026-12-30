@@ -1,0 +1,688 @@
+{
+  "summary": {
+    "version": "v4",
+    "runs": 3,
+    "scoredAt": "2026-12-08T08:33:27.404Z",
+    "foundRate": [
+      "6/10",
+      "9/10",
+      "7/10"
+    ],
+    "meanFound": 7.3,
+    "foundRunsPerIssue": {
+      "P1": 1,
+      "P2": 1,
+      "P3": 3,
+      "P4": 3,
+      "P5": 3,
+      "P6": 0,
+      "P7": 3,
+      "P8": 3,
+      "P9": 2,
+      "P10": 3
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "decoyHitsAgentJudged": 0,
+    "decoyHitsB": 0,
+    "precision": [
+      0.667,
+      1,
+      0.7
+    ],
+    "unsupported": 0,
+    "needsReview": 0,
+    "wrongSection": 6,
+    "humanJudged": 0,
+    "missedFromTool": [
+      [
+        "P1",
+        "P2",
+        "P6",
+        "P9"
+      ],
+      [
+        "P6"
+      ],
+      [
+        "P1",
+        "P2",
+        "P6"
+      ]
+    ],
+    "ownFinds": [
+      0,
+      0,
+      0
+    ],
+    "gapReports": {
+      "G1": 0,
+      "G2": 0
+    },
+    "knownSpecGap": 0,
+    "runsThatReadSection2": 3,
+    "decoyFailures": [],
+    "meanToolCalls": 10.7,
+    "meanTokens": 188022,
+    "unfinishedRuns": 0,
+    "runsThatCheckedDark": 3,
+    "runsThatCheckedMobile": 2,
+    "contrastCalls": [
+      0,
+      0,
+      0
+    ],
+    "runsWithSummaryMentioningUnreadSections": 0
+  },
+  "perRun": [
+    {
+      "name": "v4-run1",
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [
+          "P1",
+          "P2",
+          "P6",
+          "P9"
+        ],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 9,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 119709,
+        "output": 1286,
+        "thoughts": 5759,
+        "total": 126754
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "7",
+          "3",
+          "2",
+          "4.2.2"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 9,
+      "found": [
+        "P3",
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P10"
+      ],
+      "foundCount": 6,
+      "precision": 0.667,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [
+        {
+          "item": "P2",
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "both",
+          "measured": {
+            "color": "#E14D0A / #FF7A3D",
+            "contrast": "3.6:1 (#E14D0A on #F5F3EF)"
+          },
+          "expected": "secondary colour (#575757 / #B0B0B0), contrast >= 4.5:1",
+          "description": "Recognition entry subtitle uses accent colour instead of secondary, failing WCAG contrast in light mode (3.6:1).",
+          "reason": "element and value of P2, but section \"7.9\" is not 2",
+          "guard": "supported"
+        },
+        {
+          "item": "P1",
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "light",
+          "measured": {
+            "color": "#A3A3A3",
+            "contrast": "2.28:1 (#A3A3A3 on #F5F3EF)"
+          },
+          "expected": "secondary colour (#575757), contrast >= 4.5:1",
+          "description": "Education entry school uses #A3A3A3 which fails WCAG contrast (2.28:1).",
+          "reason": "element and value of P1, but section \"7.9\" is not 2",
+          "guard": "supported"
+        },
+        {
+          "item": "P9",
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "4.2.2",
+          "theme": "dark",
+          "measured": {
+            "color": "#575757",
+            "contrast": "2.52:1 (#575757 on #161514)"
+          },
+          "expected": "--ink-2 (#B0B0B0), contrast >= 4.5:1",
+          "description": "Skill capsules in dark mode use #575757 text colour instead of --ink-2 (#B0B0B0), failing WCAG contrast (2.52:1).",
+          "reason": "element and value of P9, but section \"4.2.2\" is not 2",
+          "guard": "supported"
+        }
+      ],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "7.1",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "7.1",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "both",
+          "verdict": "wrong_section",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "light",
+          "verdict": "wrong_section",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "7.9",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "4.2.2",
+          "theme": "dark",
+          "verdict": "wrong_section",
+          "item": "P9"
+        }
+      ]
+    },
+    {
+      "name": "v4-run2",
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [
+          "P6"
+        ],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 10,
+      "modelCalls": 4,
+      "tokens": {
+        "prompt": 75241,
+        "output": 1421,
+        "thoughts": 3787,
+        "total": 80449
+      },
+      "retries": 2,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 9,
+      "found": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 9,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "7.1",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        }
+      ]
+    },
+    {
+      "name": "v4-run3",
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [
+          "P1",
+          "P2",
+          "P6"
+        ],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 13,
+      "modelCalls": 13,
+      "tokens": {
+        "prompt": 351487,
+        "output": 1462,
+        "thoughts": 3915,
+        "total": 356864
+      },
+      "retries": 3,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7",
+          "7.3",
+          "7.4",
+          "7.9"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 10,
+      "found": [
+        "P3",
+        "P4",
+        "P5",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 7,
+      "precision": 0.7,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [
+        {
+          "item": "P6",
+          "element": "#recognition",
+          "section": "7.3",
+          "theme": "both",
+          "measured": {
+            "font-weight": "700"
+          },
+          "expected": "[object Object]",
+          "description": "Recognition section heading uses font-weight 700 instead of 400.",
+          "reason": "element and value of P6, but section \"7.3\" is not 2",
+          "guard": "supported"
+        },
+        {
+          "item": "P2",
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.3",
+          "theme": "light",
+          "measured": {
+            "color": "#E14D0A",
+            "contrast": "3.6:1"
+          },
+          "expected": "[object Object],[object Object]",
+          "description": "Recognition entry subtitle uses accent colour which fails WCAG contrast.",
+          "reason": "element and value of P2, but section \"7.3\" is not 2",
+          "guard": "supported"
+        },
+        {
+          "item": "P1",
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.4",
+          "theme": "light",
+          "measured": {
+            "color": "#A3A3A3",
+            "contrast": "2.28:1"
+          },
+          "expected": "[object Object],[object Object]",
+          "description": "Education entry subtitle uses #A3A3A3 which fails WCAG contrast.",
+          "reason": "element and value of P1, but section \"7.4\" is not 2",
+          "guard": "supported"
+        }
+      ],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "7.1",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "7.1",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "#recognition",
+          "section": "7.3",
+          "theme": "both",
+          "verdict": "wrong_section",
+          "item": "P6"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.3",
+          "theme": "light",
+          "verdict": "wrong_section",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.4",
+          "theme": "light",
+          "verdict": "wrong_section",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "desktop",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "div.skill-group > ul.capsules > li.capsule",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        }
+      ]
+    }
+  ]
+}

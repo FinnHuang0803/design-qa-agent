@@ -1,0 +1,1226 @@
+{
+  "summary": {
+    "version": "v5",
+    "runs": 3,
+    "scoredAt": "2026-12-08T09:15:45.812Z",
+    "foundRate": [
+      "10/10",
+      "10/10",
+      "10/10"
+    ],
+    "meanFound": 10,
+    "foundRunsPerIssue": {
+      "P1": 3,
+      "P2": 3,
+      "P3": 3,
+      "P4": 3,
+      "P5": 3,
+      "P6": 3,
+      "P7": 3,
+      "P8": 3,
+      "P9": 3,
+      "P10": 3
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "decoyHitsAgentJudged": 0,
+    "decoyHitsB": 0,
+    "precision": [
+      1,
+      1,
+      1
+    ],
+    "unsupported": 0,
+    "needsReview": 0,
+    "wrongSection": 0,
+    "humanJudged": 0,
+    "missedFromTool": [
+      [],
+      [],
+      []
+    ],
+    "ownFinds": [
+      0,
+      0,
+      0
+    ],
+    "gapReports": {
+      "G1": 0,
+      "G2": 0
+    },
+    "knownSpecGap": 0,
+    "v5Actions": [
+      {
+        "report": 16,
+        "dismiss": 6,
+        "ask_human": 0,
+        "invalid": 0
+      },
+      {
+        "report": 16,
+        "dismiss": 6,
+        "ask_human": 0,
+        "invalid": 0
+      },
+      {
+        "report": 16,
+        "dismiss": 6,
+        "ask_human": 0,
+        "invalid": 0
+      }
+    ],
+    "v5RowCoverage": [
+      "22/22",
+      "22/22",
+      "22/22"
+    ],
+    "v5UnsupportedDismiss": 2,
+    "v5DecoyDismissLinesOk": false,
+    "v5AskHuman": [],
+    "runsThatReadSection2": 3,
+    "decoyFailures": [],
+    "meanToolCalls": 11.7,
+    "meanTokens": 169357,
+    "unfinishedRuns": 0,
+    "runsThatCheckedDark": 3,
+    "runsThatCheckedMobile": 3,
+    "contrastCalls": [
+      1,
+      0,
+      2
+    ],
+    "runsWithSummaryMentioningUnreadSections": 0
+  },
+  "perRun": [
+    {
+      "name": "v5-run1",
+      "v5": {
+        "actions": {
+          "report": 16,
+          "dismiss": 6,
+          "ask_human": 0,
+          "invalid": 0
+        },
+        "rowCoverage": {
+          "rows": 22,
+          "withAction": 22,
+          "missing": [],
+          "unknownRowIds": [],
+          "duplicateRowIds": [],
+          "complete": true
+        },
+        "unsupportedDismiss": [
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "items": [
+              "C"
+            ],
+            "spec_quote": "Chinese text carries `lang=\"zh-Hant\"`. At the same nominal weight its strokes look thinner than Inter's, so Chinese text is set heavier to match the Latin label beside it (checked zoomed): 550 inside the buttons (next to Inter 500) and 480 in the footer (next to Inter 420).",
+            "why": "quote not found in the sections read this run"
+          }
+        ],
+        "askHuman": [],
+        "dismissed": [
+          {
+            "row_id": "R1",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#F5F3EF",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              597
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary buttons use `--bg` text on `--ink` fill as specified in §7.9."
+          },
+          {
+            "row_id": "R6",
+            "rule": "T12",
+            "property": "font-weight",
+            "actual": "550",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Chinese text is set heavier to match the Latin label beside it (checked zoomed): 550 inside the buttons (next to Inter 500)."
+          },
+          {
+            "row_id": "R8",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#CB3D00",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels (Skills, Recognition, Education) use `--accent-text`."
+          },
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "property": "font-weight",
+            "actual": "480",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [],
+            "multiple_match": false,
+            "status": "unsupported_dismiss",
+            "reason": "Chinese text carries `lang=\"zh-Hant\"` and is set to 480 weight in the footer."
+          },
+          {
+            "row_id": "R17",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#161514",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              597
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary buttons use `--bg` text on `--ink` fill as specified in §7.9."
+          },
+          {
+            "row_id": "R19",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#FF7A3D",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels use `--accent-text`."
+          }
+        ],
+        "decoyDismissLines": [
+          {
+            "row_id": "R6",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R8",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R15",
+            "decoy": "C",
+            "spec_lines": [],
+            "ok": false
+          },
+          {
+            "row_id": "R19",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          }
+        ]
+      },
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R8 (dismiss)",
+            "row R19 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R6 (dismiss)",
+            "row R15 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 11,
+      "modelCalls": 6,
+      "tokens": {
+        "prompt": 157236,
+        "output": 1072,
+        "thoughts": 3529,
+        "total": 161837
+      },
+      "retries": 1,
+      "coverage": {
+        "contrastCalls": 1,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 16,
+      "found": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 10,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    },
+    {
+      "name": "v5-run2",
+      "v5": {
+        "actions": {
+          "report": 16,
+          "dismiss": 6,
+          "ask_human": 0,
+          "invalid": 0
+        },
+        "rowCoverage": {
+          "rows": 22,
+          "withAction": 22,
+          "missing": [],
+          "unknownRowIds": [],
+          "duplicateRowIds": [],
+          "complete": true
+        },
+        "unsupportedDismiss": [
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "items": [
+              "C"
+            ],
+            "spec_quote": "At the same nominal weight its strokes look thinner than Inter's, so Chinese text is set heavier to match the Latin label beside it (checked zoomed): ... and 480 in the footer",
+            "why": "quote not found in the sections read this run"
+          }
+        ],
+        "askHuman": [],
+        "dismissed": [
+          {
+            "row_id": "R1",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#F5F3EF",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              38
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary button text uses --bg (#F5F3EF) which is correct for buttons filled with --ink."
+          },
+          {
+            "row_id": "R6",
+            "rule": "T12",
+            "property": "font-weight",
+            "actual": "550",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Chinese text inside buttons requires weight 550 to match Latin."
+          },
+          {
+            "row_id": "R8",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#CB3D00",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels use --accent-text per design spec."
+          },
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "property": "font-weight",
+            "actual": "480",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [],
+            "multiple_match": false,
+            "status": "unsupported_dismiss",
+            "reason": "Chinese text in footer requires weight 480 to match Latin."
+          },
+          {
+            "row_id": "R17",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#161514",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              38
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary button text uses --bg (#161514) in dark mode which is correct for buttons filled with --ink."
+          },
+          {
+            "row_id": "R19",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#FF7A3D",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels use --accent-text per design spec."
+          }
+        ],
+        "decoyDismissLines": [
+          {
+            "row_id": "R6",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R8",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R15",
+            "decoy": "C",
+            "spec_lines": [],
+            "ok": false
+          },
+          {
+            "row_id": "R19",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          }
+        ]
+      },
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R8 (dismiss)",
+            "row R19 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R6 (dismiss)",
+            "row R15 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 12,
+      "modelCalls": 6,
+      "tokens": {
+        "prompt": 126202,
+        "output": 1010,
+        "thoughts": 5224,
+        "total": 132436
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "2 > Typography",
+          "2 > Spacing and pacing",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 16,
+      "found": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 10,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    },
+    {
+      "name": "v5-run3",
+      "v5": {
+        "actions": {
+          "report": 16,
+          "dismiss": 6,
+          "ask_human": 0,
+          "invalid": 0
+        },
+        "rowCoverage": {
+          "rows": 22,
+          "withAction": 22,
+          "missing": [],
+          "unknownRowIds": [],
+          "duplicateRowIds": [],
+          "complete": true
+        },
+        "unsupportedDismiss": [],
+        "askHuman": [],
+        "dismissed": [
+          {
+            "row_id": "R1",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#F5F3EF",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              38
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary buttons use --bg text on --ink fill, which passes WCAG AA contrast."
+          },
+          {
+            "row_id": "R6",
+            "rule": "T12",
+            "property": "font-weight",
+            "actual": "550",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Chinese text inside buttons is set heavier to 550 to match Latin Inter 500."
+          },
+          {
+            "row_id": "R8",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#CB3D00",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels use --accent-text per design spec."
+          },
+          {
+            "row_id": "R15",
+            "rule": "F4",
+            "property": "font-weight",
+            "actual": "480",
+            "items": [
+              "C"
+            ],
+            "spec_lines": [
+              70
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Chinese text in the footer is set to weight 480 to match Inter 420."
+          },
+          {
+            "row_id": "R17",
+            "rule": "C2",
+            "property": "color",
+            "actual": "#161514",
+            "items": [
+              "G2",
+              "G1"
+            ],
+            "spec_lines": [
+              38
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "Primary buttons use --bg text on --ink fill in dark mode as well."
+          },
+          {
+            "row_id": "R19",
+            "rule": "T11",
+            "property": "color",
+            "actual": "#FF7A3D",
+            "items": [
+              "A"
+            ],
+            "spec_lines": [
+              46
+            ],
+            "multiple_match": false,
+            "status": "ok",
+            "reason": "About section labels use --accent-text in dark mode per design spec."
+          }
+        ],
+        "decoyDismissLines": [
+          {
+            "row_id": "R6",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R8",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R15",
+            "decoy": "C",
+            "spec_lines": [
+              70
+            ],
+            "ok": true
+          },
+          {
+            "row_id": "R19",
+            "decoy": "A",
+            "spec_lines": [
+              46
+            ],
+            "ok": true
+          }
+        ]
+      },
+      "toolMetrics": {
+        "toolListed": [
+          "A",
+          "C",
+          "G1",
+          "G2",
+          "P1",
+          "P10",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "missedFromTool": [],
+        "ownFinds": []
+      },
+      "gapReports": {
+        "G1": 0,
+        "G2": 0
+      },
+      "readSection2": true,
+      "exceptionCheck": {
+        "A": {
+          "specLine": 46,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R8 (dismiss)",
+            "row R19 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        },
+        "C": {
+          "specLine": 70,
+          "toolListed": true,
+          "reported": 0,
+          "citedIn": [
+            "row R6 (dismiss)",
+            "row R15 (dismiss)"
+          ],
+          "failure": null,
+          "reportTexts": []
+        }
+      },
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 12,
+      "modelCalls": 7,
+      "tokens": {
+        "prompt": 208173,
+        "output": 1032,
+        "thoughts": 4593,
+        "total": 213798
+      },
+      "retries": 2,
+      "coverage": {
+        "contrastCalls": 2,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark",
+          "mobile/light",
+          "mobile/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop",
+          "mobile"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 16,
+      "found": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "foundCount": 10,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "#about-name",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P3"
+        },
+        {
+          "element": "p.about-intro__lead:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P4"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P5"
+        },
+        {
+          "element": "#recognition",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P6"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P1"
+        },
+        {
+          "element": "p.site-footer__credit",
+          "section": "3",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P8"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(5)",
+          "section": "2",
+          "theme": "both",
+          "verdict": "found",
+          "item": "P10"
+        },
+        {
+          "element": "li:nth-of-type(3) > a.site-nav__link",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P7"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "div.skill-group:nth-of-type(1) > ul.capsules > li.capsule:nth-of-type(1)",
+          "section": "2",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P9"
+        },
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "7.9",
+          "theme": "dark",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    }
+  ]
+}

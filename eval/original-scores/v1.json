@@ -1,0 +1,231 @@
+{
+  "summary": {
+    "version": "v1",
+    "runs": 3,
+    "scoredAt": "2026-12-08T04:19:11.848Z",
+    "foundRate": [
+      "0/10",
+      "0/10",
+      "0/10"
+    ],
+    "meanFound": 0,
+    "foundRunsPerIssue": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0,
+      "P5": 0,
+      "P6": 0,
+      "P7": 0,
+      "P8": 0,
+      "P9": 0,
+      "P10": 0
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 3,
+      "C": 2
+    },
+    "precision": [
+      0,
+      0,
+      0
+    ],
+    "unsupported": 0,
+    "needsReview": 2,
+    "meanToolCalls": 5,
+    "meanTokens": 38006,
+    "unfinishedRuns": 0,
+    "runsThatCheckedDark": 0
+  },
+  "perRun": [
+    {
+      "name": "v1-run1",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 5,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 37524,
+        "output": 625,
+        "thoughts": 0,
+        "total": 38149
+      },
+      "retries": 0,
+      "reported": 4,
+      "found": [],
+      "foundCount": 0,
+      "precision": 0,
+      "decoyHits": [
+        "B",
+        "B",
+        "C"
+      ],
+      "unsupported": [],
+      "needsReview": [
+        {
+          "selector": "p.about-closing__line",
+          "theme": "light",
+          "rule_section": "7.10",
+          "problem": "The analytics note (\"This site uses Google Analytics to count visits. No personal details are collected.\") is missing from the bottom of the page.",
+          "evidence": {
+            "actual": "missing from about-test.html",
+            "expected": "Analytics note (§7.10) under the closing buttons"
+          },
+          "reason": "matches no test-set item",
+          "guard": "supported"
+        }
+      ],
+      "needsHuman": [
+        "Please verify if about-test.html is an incomplete draft or test file meant to contain these missing sections."
+      ],
+      "judged": [
+        {
+          "selector": "#lab-proto",
+          "theme": "light",
+          "rule_section": "7.2a",
+          "verdict": "decoy",
+          "item": "B"
+        },
+        {
+          "selector": "p.glass-card__title:nth-of-type(1)",
+          "theme": "light",
+          "rule_section": "7",
+          "verdict": "decoy",
+          "item": "B"
+        },
+        {
+          "selector": "p.about-closing__line",
+          "theme": "light",
+          "rule_section": "7.10",
+          "verdict": "needs_review",
+          "item": null
+        },
+        {
+          "selector": "p.about-closing__line",
+          "theme": "light",
+          "rule_section": "7.5",
+          "verdict": "decoy",
+          "item": "C"
+        }
+      ],
+      "screenshots": [
+        "desktop/light"
+      ],
+      "checkedDark": false,
+      "specSectionsRead": [
+        "(contents)",
+        "2",
+        "7"
+      ]
+    },
+    {
+      "name": "v1-run2",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 5,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 37536,
+        "output": 340,
+        "thoughts": 0,
+        "total": 37876
+      },
+      "retries": 0,
+      "reported": 1,
+      "found": [],
+      "foundCount": 0,
+      "precision": 0,
+      "decoyHits": [
+        "C"
+      ],
+      "unsupported": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "selector": "body",
+          "theme": "both",
+          "rule_section": "7",
+          "verdict": "decoy",
+          "item": "C"
+        }
+      ],
+      "screenshots": [
+        "desktop/light"
+      ],
+      "checkedDark": false,
+      "specSectionsRead": [
+        "(contents)",
+        "2",
+        "7"
+      ]
+    },
+    {
+      "name": "v1-run3",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 5,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 37536,
+        "output": 458,
+        "thoughts": 0,
+        "total": 37994
+      },
+      "retries": 0,
+      "reported": 2,
+      "found": [],
+      "foundCount": 0,
+      "precision": 0,
+      "decoyHits": [
+        "B"
+      ],
+      "unsupported": [],
+      "needsReview": [
+        {
+          "selector": "p.site-footer__credit",
+          "theme": "light",
+          "rule_section": "7.10",
+          "problem": "The About page footer/closing is missing the required analytics note (§7.10).",
+          "evidence": {
+            "selector": "p.site-footer__credit",
+            "text": "Finn Huang - Built with Claude Code",
+            "expected spec": "Section 7.10 requires the analytics note: 'This site uses Google Analytics to count visits. No personal details are collected.' styled like the project disclaimer (Inter 13, tertiary, centred, 48px below the buttons)."
+          },
+          "reason": "element of P8, but rule_section \"7.10\" is not 3",
+          "guard": "supported"
+        }
+      ],
+      "needsHuman": [],
+      "judged": [
+        {
+          "selector": "#lab-proto",
+          "theme": "light",
+          "rule_section": "7",
+          "verdict": "decoy",
+          "item": "B"
+        },
+        {
+          "selector": "p.site-footer__credit",
+          "theme": "light",
+          "rule_section": "7.10",
+          "verdict": "needs_review",
+          "item": "P8"
+        }
+      ],
+      "screenshots": [
+        "desktop/light"
+      ],
+      "checkedDark": false,
+      "specSectionsRead": [
+        "(contents)",
+        "2",
+        "7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "summary": {
+    "version": "v1b",
+    "runs": 3,
+    "scoredAt": "2026-12-08T05:41:51.835Z",
+    "foundRate": [
+      "1/10",
+      "1/10",
+      "0/10"
+    ],
+    "meanFound": 0.7,
+    "foundRunsPerIssue": {
+      "P1": 0,
+      "P2": 1,
+      "P3": 0,
+      "P4": 0,
+      "P5": 1,
+      "P6": 0,
+      "P7": 0,
+      "P8": 0,
+      "P9": 0,
+      "P10": 0
+    },
+    "decoyHits": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "precision": [
+      0.5,
+      1,
+      null
+    ],
+    "unsupported": 0,
+    "needsReview": 0,
+    "wrongSection": 1,
+    "humanJudged": 0,
+    "knownSpecGap": 0,
+    "meanToolCalls": 7,
+    "meanTokens": 67301,
+    "unfinishedRuns": 0,
+    "runsThatCheckedDark": 1,
+    "runsThatCheckedMobile": 0,
+    "contrastCalls": [
+      0,
+      3,
+      0
+    ],
+    "runsWithSummaryMentioningUnreadSections": 0
+  },
+  "perRun": [
+    {
+      "name": "v1b-run1",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 6,
+      "modelCalls": 3,
+      "tokens": {
+        "prompt": 22111,
+        "output": 337,
+        "thoughts": 0,
+        "total": 22448
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light"
+        ],
+        "themesSeen": [
+          "light"
+        ],
+        "viewportsSeen": [
+          "desktop"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 2,
+      "found": [
+        "P5"
+      ],
+      "foundCount": 1,
+      "precision": 0.5,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [
+        {
+          "item": "P6",
+          "element": "#recognition",
+          "section": "7.3",
+          "theme": "light",
+          "measured": {
+            "font-weight": "700"
+          },
+          "expected": "weight 400 (Cal Sans)",
+          "description": "Recognition heading font weight is 700 instead of 400.",
+          "reason": "element and value of P6, but section \"7.3\" is not 2",
+          "guard": "supported"
+        }
+      ],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "#recognition",
+          "section": "7.3",
+          "theme": "light",
+          "verdict": "wrong_section",
+          "item": "P6"
+        },
+        {
+          "element": "strong",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P5"
+        }
+      ]
+    },
+    {
+      "name": "v1b-run2",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 10,
+      "modelCalls": 8,
+      "tokens": {
+        "prompt": 138067,
+        "output": 530,
+        "thoughts": 0,
+        "total": 138597
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 3,
+        "screenshots": [
+          "desktop/light",
+          "desktop/dark"
+        ],
+        "themesSeen": [
+          "light",
+          "dark"
+        ],
+        "viewportsSeen": [
+          "desktop"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "3",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 1,
+      "found": [
+        "P2"
+      ],
+      "foundCount": 1,
+      "precision": 1,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": [
+        {
+          "element": "section.container.about-section:nth-of-type(4) > ul.entries > li.entry > div.entry__main > p.entry__sub:nth-of-type(2)",
+          "section": "2",
+          "theme": "light",
+          "verdict": "found",
+          "item": "P2"
+        }
+      ]
+    },
+    {
+      "name": "v1b-run3",
+      "stopReason": "save_report",
+      "unfinished": false,
+      "findingsFrom": "save_report",
+      "toolCalls": 5,
+      "modelCalls": 5,
+      "tokens": {
+        "prompt": 40721,
+        "output": 138,
+        "thoughts": 0,
+        "total": 40859
+      },
+      "retries": 0,
+      "coverage": {
+        "contrastCalls": 0,
+        "screenshots": [
+          "desktop/light"
+        ],
+        "themesSeen": [
+          "light"
+        ],
+        "viewportsSeen": [
+          "desktop"
+        ],
+        "specSectionsRead": [
+          "(contents)",
+          "2",
+          "7"
+        ],
+        "summaryMentionsUnread": [],
+        "issuesCitingUnread": []
+      },
+      "reported": 0,
+      "found": [],
+      "foundCount": 0,
+      "precision": null,
+      "humanJudged": [],
+      "knownSpecGap": 0,
+      "decoyHits": [],
+      "unsupported": [],
+      "wrongSection": [],
+      "needsReview": [],
+      "needsHuman": [],
+      "judged": []
+    }
+  ]
+}

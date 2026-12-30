@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+.dev.vars
+.claude/
+# Written by your own runs and by the scorer
+reports/
+runs/
+eval/needs-review-*.md
+eval/results/*.json
+eval/results/runs-*-local*/
+eval/results/runs-v5-mcptest*/

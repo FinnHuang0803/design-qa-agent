@@ -1,0 +1,534 @@
+{
+  "note": "Hand-written Gemini declarations as used in v1b-v5 (lib/tools.mjs at commit a4efb8c). The Zod-generated ones must stay equal.",
+  "tools": {
+    "screenshot_page": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "viewport": {
+          "type": "string",
+          "enum": [
+            "desktop",
+            "mobile"
+          ],
+          "description": "desktop = 1440px wide, mobile = 375px. Default desktop."
+        },
+        "theme": {
+          "type": "string",
+          "enum": [
+            "light",
+            "dark"
+          ],
+          "description": "Site colour theme. Default light."
+        }
+      },
+      "required": [
+        "url"
+      ]
+    },
+    "check_contrast": {
+      "type": "object",
+      "properties": {
+        "fg": {
+          "type": "string",
+          "description": "Text colour, #RRGGBB or rgb()."
+        },
+        "bg": {
+          "type": "string",
+          "description": "Background colour, #RRGGBB or rgb()."
+        },
+        "fontSizePx": {
+          "type": "number"
+        },
+        "fontWeight": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "fg",
+        "bg"
+      ]
+    },
+    "compare_to_spec": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url"
+      ]
+    },
+    "read_design_spec": {
+      "type": "object",
+      "properties": {
+        "section": {
+          "type": "string",
+          "description": "Section id from the table of contents, e.g. \"2\" or \"6.0a\"."
+        }
+      }
+    },
+    "save_report": {
+      "type": "object",
+      "properties": {
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "element": {
+                "type": "string",
+                "description": "CSS selector of the element, exactly as screenshot_page returned it."
+              },
+              "section": {
+                "type": "string",
+                "description": "Design spec section id the issue breaks, e.g. \"2\" or \"3\"."
+              },
+              "theme": {
+                "type": "string",
+                "enum": [
+                  "light",
+                  "dark",
+                  "both"
+                ],
+                "description": "Theme in which the value was measured."
+              },
+              "measured": {
+                "type": "array",
+                "description": "The measured values that break the rule, copied from tool results: colours as #RRGGBB, sizes in px, font weights, font family, contrast ratio, or the exact text.",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "property": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "property",
+                    "value"
+                  ]
+                }
+              },
+              "expected": {
+                "type": "string",
+                "description": "What the rule requires, from the design spec."
+              },
+              "description": {
+                "type": "string",
+                "description": "One sentence: what is wrong."
+              }
+            },
+            "required": [
+              "element",
+              "section",
+              "theme",
+              "measured",
+              "expected",
+              "description"
+            ]
+          }
+        },
+        "needs_human": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Things you could not decide and a person should look at."
+        }
+      },
+      "required": [
+        "issues",
+        "needs_human"
+      ]
+    }
+  },
+  "save_report_v5": {
+    "type": "object",
+    "properties": {
+      "rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "row_id": {
+              "type": "string",
+              "description": "row_id of a compare_to_spec row, e.g. \"R3\"."
+            },
+            "action": {
+              "type": "string",
+              "enum": [
+                "report",
+                "dismiss",
+                "ask_human"
+              ],
+              "description": "report = it breaks the design system; dismiss = a sentence in the sections you read allows it; ask_human = you cannot decide."
+            },
+            "spec_quote": {
+              "type": "string",
+              "description": "dismiss only: the sentence that allows it, copied word for word from a section you read (at least 15 characters)."
+            },
+            "reason": {
+              "type": "string",
+              "description": "One sentence. Required for dismiss and ask_human."
+            }
+          },
+          "required": [
+            "row_id",
+            "action"
+          ]
+        },
+        "description": "One entry for every row compare_to_spec returned."
+      },
+      "issues": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "element": {
+              "type": "string",
+              "description": "CSS selector of the element, exactly as screenshot_page returned it."
+            },
+            "section": {
+              "type": "string",
+              "description": "Design spec section id the issue breaks, e.g. \"2\" or \"3\"."
+            },
+            "theme": {
+              "type": "string",
+              "enum": [
+                "light",
+                "dark",
+                "both"
+              ],
+              "description": "Theme in which the value was measured."
+            },
+            "measured": {
+              "type": "array",
+              "description": "The measured values that break the rule, copied from tool results: colours as #RRGGBB, sizes in px, font weights, font family, contrast ratio, or the exact text.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "property": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "property",
+                  "value"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "description": "What the rule requires, from the design spec."
+            },
+            "description": {
+              "type": "string",
+              "description": "One sentence: what is wrong."
+            }
+          },
+          "required": [
+            "element",
+            "section",
+            "theme",
+            "measured",
+            "expected",
+            "description"
+          ]
+        },
+        "description": "Issues that are not a compare_to_spec row (same format as before); can be empty."
+      },
+      "needs_human": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Other things you could not decide and a person should look at."
+      }
+    },
+    "required": [
+      "rows",
+      "issues",
+      "needs_human"
+    ]
+  },
+  "ISSUE_SCHEMA": {
+    "type": "object",
+    "properties": {
+      "element": {
+        "type": "string",
+        "description": "CSS selector of the element, exactly as screenshot_page returned it."
+      },
+      "section": {
+        "type": "string",
+        "description": "Design spec section id the issue breaks, e.g. \"2\" or \"3\"."
+      },
+      "theme": {
+        "type": "string",
+        "enum": [
+          "light",
+          "dark",
+          "both"
+        ],
+        "description": "Theme in which the value was measured."
+      },
+      "measured": {
+        "type": "array",
+        "description": "The measured values that break the rule, copied from tool results: colours as #RRGGBB, sizes in px, font weights, font family, contrast ratio, or the exact text.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "property": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "property",
+            "value"
+          ]
+        }
+      },
+      "expected": {
+        "type": "string",
+        "description": "What the rule requires, from the design spec."
+      },
+      "description": {
+        "type": "string",
+        "description": "One sentence: what is wrong."
+      }
+    },
+    "required": [
+      "element",
+      "section",
+      "theme",
+      "measured",
+      "expected",
+      "description"
+    ]
+  },
+  "ROW_ACTION_SCHEMA": {
+    "type": "object",
+    "properties": {
+      "row_id": {
+        "type": "string",
+        "description": "row_id of a compare_to_spec row, e.g. \"R3\"."
+      },
+      "action": {
+        "type": "string",
+        "enum": [
+          "report",
+          "dismiss",
+          "ask_human"
+        ],
+        "description": "report = it breaks the design system; dismiss = a sentence in the sections you read allows it; ask_human = you cannot decide."
+      },
+      "spec_quote": {
+        "type": "string",
+        "description": "dismiss only: the sentence that allows it, copied word for word from a section you read (at least 15 characters)."
+      },
+      "reason": {
+        "type": "string",
+        "description": "One sentence. Required for dismiss and ask_human."
+      }
+    },
+    "required": [
+      "row_id",
+      "action"
+    ]
+  },
+  "REPORT_SCHEMA": {
+    "type": "object",
+    "properties": {
+      "issues": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "element": {
+              "type": "string",
+              "description": "CSS selector of the element, exactly as screenshot_page returned it."
+            },
+            "section": {
+              "type": "string",
+              "description": "Design spec section id the issue breaks, e.g. \"2\" or \"3\"."
+            },
+            "theme": {
+              "type": "string",
+              "enum": [
+                "light",
+                "dark",
+                "both"
+              ],
+              "description": "Theme in which the value was measured."
+            },
+            "measured": {
+              "type": "array",
+              "description": "The measured values that break the rule, copied from tool results: colours as #RRGGBB, sizes in px, font weights, font family, contrast ratio, or the exact text.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "property": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "property",
+                  "value"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "description": "What the rule requires, from the design spec."
+            },
+            "description": {
+              "type": "string",
+              "description": "One sentence: what is wrong."
+            }
+          },
+          "required": [
+            "element",
+            "section",
+            "theme",
+            "measured",
+            "expected",
+            "description"
+          ]
+        }
+      },
+      "needs_human": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "issues",
+      "needs_human"
+    ]
+  },
+  "REPORT_SCHEMA_V5": {
+    "type": "object",
+    "properties": {
+      "rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "row_id": {
+              "type": "string",
+              "description": "row_id of a compare_to_spec row, e.g. \"R3\"."
+            },
+            "action": {
+              "type": "string",
+              "enum": [
+                "report",
+                "dismiss",
+                "ask_human"
+              ],
+              "description": "report = it breaks the design system; dismiss = a sentence in the sections you read allows it; ask_human = you cannot decide."
+            },
+            "spec_quote": {
+              "type": "string",
+              "description": "dismiss only: the sentence that allows it, copied word for word from a section you read (at least 15 characters)."
+            },
+            "reason": {
+              "type": "string",
+              "description": "One sentence. Required for dismiss and ask_human."
+            }
+          },
+          "required": [
+            "row_id",
+            "action"
+          ]
+        }
+      },
+      "issues": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "element": {
+              "type": "string",
+              "description": "CSS selector of the element, exactly as screenshot_page returned it."
+            },
+            "section": {
+              "type": "string",
+              "description": "Design spec section id the issue breaks, e.g. \"2\" or \"3\"."
+            },
+            "theme": {
+              "type": "string",
+              "enum": [
+                "light",
+                "dark",
+                "both"
+              ],
+              "description": "Theme in which the value was measured."
+            },
+            "measured": {
+              "type": "array",
+              "description": "The measured values that break the rule, copied from tool results: colours as #RRGGBB, sizes in px, font weights, font family, contrast ratio, or the exact text.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "property": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "property",
+                  "value"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "description": "What the rule requires, from the design spec."
+            },
+            "description": {
+              "type": "string",
+              "description": "One sentence: what is wrong."
+            }
+          },
+          "required": [
+            "element",
+            "section",
+            "theme",
+            "measured",
+            "expected",
+            "description"
+          ]
+        }
+      },
+      "needs_human": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "rows",
+      "issues",
+      "needs_human"
+    ]
+  }
+}
